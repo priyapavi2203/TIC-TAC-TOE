@@ -1,2 +1,22 @@
-# TIC-TAC-TOE
-A game where people can play tic tac toe virtually, the person wins if they tend to match three cross or three O's diagonally,vertically or horizontally. It's a fun and simple gaming for the beginners
+# Tic Tac Toe
+
+Simple Tic Tac Toe game made using Python.
+
+## Features
+- 2 player game
+- Winner detection
+- Draw detection
+- Console based gameplay
+
+## How to Run
+
+1. Install Python
+2. Download the project
+3. Run:
+
+```bash
+python main.py
+```
+#Author
+Made by Pavithra Magendiran
+
